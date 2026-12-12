@@ -1,10 +1,10 @@
 ## William Cressman
 
  - 🎿 Ski instructor
- - 🌱 Learning by creating projects
- - 📫 Canadian 🇨🇦, 19 y/o
- - 📖 CS Student at University of Waterloo
- - 🏫 Graduate from Lycee Claudel
+ - 📖 Double Degree student at Waterloo & Wilfrid Laurier
+ - ⛰️ Climber
+
+Check out my [personal website]([url](https://wcressman.com/))
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=WCressman&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=WCressman&show_icons=true&include_all_commits=true&theme=dark_github)
 
