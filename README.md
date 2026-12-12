@@ -6,7 +6,7 @@
  - 📖 CS Student at University of Waterloo
  - 🏫 Graduate from Lycee Claudel
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=wcressman)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=WCressman&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=WCressman&show_icons=true&include_all_commits=true&theme=dark_github)
 
 <!---
 WCressman/WCressman is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
