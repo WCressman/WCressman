@@ -4,7 +4,7 @@
  - 📖 Double Degree student at Waterloo & Wilfrid Laurier
  - ⛰️ Climber
 
-Check out my [personal website]([https://wcressman.com/])
+Check out my [personal website](https://wcressman.com/)
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=WCressman&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=WCressman&show_icons=true&include_all_commits=true&theme=dark_github)
 
